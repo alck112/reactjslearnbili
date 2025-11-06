@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+
+    <!-- React核心包，提供了操作React的所有必要功能，但不提供DOM操作相关的部分功能   -->
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <!-- ReactDOM，提供了支持react操作DOM的相关功能 -->
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <!-- Babel，一个JavaScript代码转译器，可以把ES6代码转换成ES5代码的的语法转换工具，也可以把JSX代码转换成javascript代码 -->
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <link rel="stylesheet" href="lesson7.css">
+</head>
+<body>
+    <div id="root">
+
+    </div>
+
+    <script type="text/babel">
+
+        // const myStyle = {color: 'blue', fontSize: '60px'};
+        //行内样式
+        // const VDOM =
+        //     <div>
+        //         <p style={{color: 'red', fontSize: '80px'}}>A string</p>
+        //         <p style={myStyle}>Another string</p>
+        //     </div>
+
+        const VDOM =
+            <div>
+                <p className={'myStyle myStyle2'}>Some text</p>
+            </div>
+        // React把数据展示到#root标签
+        const root = ReactDOM.createRoot(document.querySelector('#root'))
+        // 渲染，把msg变量的信息渲染到绑定的根节点中
+        root.render(VDOM)
+    </script>
+
+</body>
+</html>
